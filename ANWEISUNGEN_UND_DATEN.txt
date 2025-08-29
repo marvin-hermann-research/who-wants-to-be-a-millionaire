@@ -1,0 +1,162 @@
+DIE DATEI NICHT UMBENENNEN!!!
+
+------------ Anleitung wie das Programm funktioniert:
+    
+    Logo holen / wegmachen: Pfeil runter kann man wenn man will halt im Hintergrund da haben
+
+    Allgemein ist alles mit der Maus bedienbar
+    
+    Auf Knöpfe drücken um weiterzumachen
+    Auf Antworten drücken um auszuwählen
+    Auf Frage drücken um aufzulösen
+
+    Joker ausklappen / einklappen: rechte Maustaste
+    Joker nutzen: klicke auf sie drauf
+
+    Man kann aber auch Elemente rücksetzen das geht nur mit der Tastatur:
+    Frage neu laden: Leertaste
+    Joker neu laden: R
+
+Diese Text Datei beinhaltet all die Texte die im Spiel gebraucht werden.
+Dazu zählen die 12 Fragen und jeweiligen Antwortmöglichkeiten als auch die Bezeichnungen für die verschiedenen Level.
+Zusätzlich muss hier auch angegeben werden welche Antwort der Frage richtig ist.
+
+Bearbeite dazu einfach die Texte unten aber achte darauf das Schema nicht zu brechen (einfach nur RECHTS vom Doppelpunkt bearbeiten)
+fr fr lösch aber keine Leerzeichen um die Doppelpunkte herum, sonnst könnte das Programm abstürzen
+
+------------ Beispiel Schema: (hier noch nichts bearbeiten ist nur das Beispiel)
+Beispiel Titelname : irgendein Titel
+
+Beispiel Level Bezeichnung 1: irgendein Text
+Beispiel Level Bezeichnung 2: irgendein Text
+Beispiel Level Bezeichnung 3: irgendein Text
+Beispiel Level Bezeichnung 4: irgendein Text
+Beispiel Level Bezeichnung 5: irgendein Text
+Beispiel Level Bezeichnung 6: irgendein Text
+Beispiel Level Bezeichnung 7: irgendein Text
+Beispiel Level Bezeichnung 8: irgendein Text
+Beispiel Level Bezeichnung 9: irgendein Text
+Beispiel Level Bezeichnung 10: irgendein Text
+Beispiel Level Bezeichnung 11: irgendein Text
+Beispiel Level Bezeichnung 12: irgendein Text
+
+Beispielfrage X :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : hier entweder A, B, C oder D eingeben ODER falls alles richtig einfach A, B, C, D eingeben
+
+------------ Ab hier bearbeiten:
+Titelname : Titel
+
+Level Bezeichnung 1 : irgendein Text
+Level Bezeichnung 2 : irgendein Text
+Level Bezeichnung 3 : irgendein Text 
+Level Bezeichnung 4 : irgendein Text
+Level Bezeichnung 5 : irgendein Text
+Level Bezeichnung 6 : irgendein Text
+Level Bezeichnung 7 : irgendein Text
+Level Bezeichnung 8 : irgendein Text
+Level Bezeichnung 9 : irgendein Text
+Level Bezeichnung 10 : irgendein Text
+Level Bezeichnung 11 : irgendein Text
+Level Bezeichnung 12 : irgendein Text
+
+Frage 1 :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : A, B, C, D
+
+Frage 2 :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : A
+
+Frage 3 :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : A
+
+
+Frage 4 :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : A
+
+Frage 5 :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : A
+
+Frage 6 :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : A
+
+Frage 7 :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : A
+
+Frage 8 :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : A
+
+Frage 9 :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : A
+
+Frage 10 :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : A
+
+Frage 11 :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : A
+
+Frage 12 :
+Text : hier die Frage eingeben
+A : irgendeine Antwort
+B : irgendeine Antwort
+C : irgendeine Antwort
+D : irgendeine Antwort
+Richtige Antwort : A
